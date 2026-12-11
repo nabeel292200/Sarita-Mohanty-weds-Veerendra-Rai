@@ -1,16 +1,16 @@
 export const weddingConfig = {
   "meta": {
     "templateName": "Gulistan",
-    "slug": "kabir-and-ira",
+    "slug": "veerendra-and-sarita",
     "language": "en",
     "passwordProtected": false
   },
   "couple": {
-    "brideName": "Ira Malhotra",
-    "brideParents": "Daughter of Mr. & Mrs. Rajiv Malhotra",
-    "groomName": "Kabir Khanna",
-    "groomParents": "Son of Mr. & Mrs. Sanjay Khanna",
-    "monogram": "I · K"
+    "brideName": "Sarita Mohanty",
+    "brideParents": "Daughter of Sasmita Mohanty & Bidyadhar Mohanty",
+    "groomName": "Veerendra Rai",
+    "groomParents": "Son of Parvesh Rai & Pankaj Rai",
+    "monogram": "S · V"
   },
   "copy": {
     "heroKicker": "Together with their families",
@@ -38,18 +38,18 @@ export const weddingConfig = {
     "giftsTitle": "Your presence is our present",
     "giftsBody": "Your love and good wishes are the greatest gifts we could ever ask for. Your presence alone is a treasure.",
     "rsvpTitle": "Will you celebrate with us?",
-    "rsvpSubtitle": "Kindly reply by September 30, 2027.",
+    "rsvpSubtitle": "Kindly reply by January 15, 2027.",
     "closingKicker": "And so the journey begins",
     "closingTitle": "We can't wait to celebrate with you",
     "closingBody": "Thank you for being part of our story. We look forward to a day filled with happy tears, warm embraces, and memories we will treasure forever."
   },
   "wedding": {
-    "isoDateTime": "2027-10-15T19:00:00+05:30",
+    "isoDateTime": "2027-01-27T19:30:00+05:30",
     "timezone": "Asia/Kolkata",
-    "displayDate": "October 15, 2027",
-    "day": "Friday",
-    "time": "7:00 PM",
-    "endIsoDateTime": "2027-10-15T22:00:00+05:30"
+    "displayDate": "January 27, 2027",
+    "day": "Wednesday",
+    "time": "7:30 PM",
+    "endIsoDateTime": "2027-01-27T23:00:00+05:30"
   },
   "media": {
     "introVideo": "./assets/video/opening-v3.mp4",
@@ -57,24 +57,24 @@ export const weddingConfig = {
     "backgroundMusic": "./assets/audio/music.mp3",
     "gallery": [
       {
-        "src": "./assets/gallery/gallery-01-v2.webp",
-        "alt": "A soft botanical wedding moment"
+        "src": "./assets/gallery/gallery-06-v2.webp",
+        "alt": "Sarita and Veerendra hand in hand on the temple steps"
       },
       {
-        "src": "./assets/gallery/gallery-02-v2.webp",
-        "alt": "Wedding florals and details"
+        "src": "./assets/gallery/gallery-01-v2.webp",
+        "alt": "Sarita and Veerendra by the lake at sunset"
+      },
+      {
+        "src": "./assets/gallery/gallery-07-v2.webp",
+        "alt": "Sarita and Veerendra in front of a terracotta wall"
       },
       {
         "src": "./assets/gallery/gallery-03-v2.webp",
-        "alt": "A quiet moment between the couple"
+        "alt": "Sarita and Veerendra sitting together by the water"
       },
       {
         "src": "./assets/gallery/gallery-04-v2.webp",
-        "alt": "A celebration in the garden"
-      },
-      {
-        "src": "./assets/gallery/gallery-05-v2.webp",
-        "alt": "Elegant wedding décor"
+        "alt": "A quiet moment between Sarita and Veerendra"
       }
     ]
   },
@@ -90,10 +90,10 @@ export const weddingConfig = {
     "pauseAfterInteractionMs": 5000
   },
   "venue": {
-    "name": "The Lodhi",
-    "address": "New Delhi, Delhi, India",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Lodhi%2C%20New%20Delhi%2C%20Delhi%2C%20India",
-    "note": "Please arrive by 6:30 PM so everyone is seated before the ceremony begins."
+    "name": "Le Vivanta",
+    "address": "Survey No. 82, 100 Feet Road, Village More Manvelpada, Ekvira Darshan, Virar East, Vasai-Virar, Maharashtra 401209",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Le%20Vivanta%2C%20Survey%20No.%2082%2C%20100%20Feet%20Road%2C%20Village%20More%20Manvelpada%2C%20Ekvira%20Darshan%2C%20Virar%20East%2C%20Vasai-Virar%2C%20Maharashtra%20401209",
+    "note": "Please arrive by 7:30 PM so everyone is seated before the ceremony begins."
   },
   "dressCode": {
     "title": "Festive Formal",
@@ -108,70 +108,40 @@ export const weddingConfig = {
   },
   "preWeddingEvents": [
     {
-      "title": "Welcome Night",
-      "start": "2027-10-14T17:00:00+05:30",
-      "end": "2027-10-14T20:00:00+05:30",
-      "date": "October 14, 2027",
-      "time": "5:00 PM — 8:00 PM",
-      "venue": "The Lodhi, New Delhi",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Lodhi%2C%20New%20Delhi%2C%20Delhi%2C%20India",
-      "note": "An evening of music, dancing and colour with family and friends."
-    },
-    {
-      "title": "Ceremony",
-      "start": "2027-10-15T19:00:00+05:30",
-      "end": "2027-10-15T22:00:00+05:30",
-      "date": "October 15, 2027",
-      "time": "7:00 PM — 10:00 PM",
-      "venue": "The Lodhi, New Delhi",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Lodhi%2C%20New%20Delhi%2C%20Delhi%2C%20India",
+      "title": "Wedding Ceremony",
+      "start": "2027-01-27T19:30:00+05:30",
+      "end": "2027-01-27T23:00:00+05:30",
+      "date": "January 27, 2027",
+      "time": "7:30 PM — 11:00 PM",
+      "venue": "Le Vivanta, Virar East",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Le%20Vivanta%2C%20Survey%20No.%2082%2C%20100%20Feet%20Road%2C%20Village%20More%20Manvelpada%2C%20Ekvira%20Darshan%2C%20Virar%20East%2C%20Vasai-Virar%2C%20Maharashtra%20401209",
       "note": "The exchange of vows with our families, followed by dinner."
-    },
-    {
-      "title": "Celebration",
-      "start": "2027-10-16T19:00:00+05:30",
-      "end": "2027-10-16T22:00:00+05:30",
-      "date": "October 16, 2027",
-      "time": "7:00 PM — 10:00 PM",
-      "venue": "The Lodhi, New Delhi",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Lodhi%2C%20New%20Delhi%2C%20Delhi%2C%20India",
-      "note": "The couple's grand entrance and an evening of celebration."
-    },
-    {
-      "title": "Reception",
-      "start": "2027-10-17T19:00:00+05:30",
-      "end": "2027-10-17T22:00:00+05:30",
-      "date": "October 17, 2027",
-      "time": "7:00 PM — 10:00 PM",
-      "venue": "The Lodhi, New Delhi",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Lodhi%2C%20New%20Delhi%2C%20Delhi%2C%20India",
-      "note": "A celebratory dinner to conclude the festivities."
     }
   ],
   "program": [
     {
-      "time": "6:30 PM",
+      "time": "7:30 PM",
       "title": "Guest arrival",
       "detail": "Welcome & refreshments"
     },
     {
-      "time": "7:00 PM",
+      "time": "8:00 PM",
       "title": "Wedding ceremony",
       "detail": "Exchange of vows & rings"
     },
     {
-      "time": "8:00 PM",
+      "time": "9:00 PM",
       "title": "Toasts & photographs",
       "detail": "Family greetings & portraits"
     },
     {
-      "time": "8:30 PM",
+      "time": "9:30 PM",
       "title": "Dinner",
       "detail": "A feast shared with love"
     }
   ],
   "rsvp": {
-    "deadlineIso": "2027-10-01T23:59:59+05:30",
+    "deadlineIso": "2027-01-15T23:59:59+05:30",
     "endpoint": "",
     "previewStorageKey": "eden-template-rsvps",
     "mealOptions": [

@@ -11,3 +11,5 @@ This is a static website: there is no build step. Preview it with `npx serve .`
 3. Replace photos and music with the client's files, keeping the same file names.
 4. Keep the "Crafted by Zetron Tech" credit and the WhatsApp number +91 80759 88090 (`zetron.js`).
 5. Deploy the folder to Cloudflare Pages and attach `name-name.wedding.zetron.in`.
+
+# Sarita-Mohanty-weds-Veerendra-Rai
