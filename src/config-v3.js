@@ -59,24 +59,24 @@ export const weddingConfig = {
     "backgroundMusic": "./assets/audio/music.mp3",
     "gallery": [
       {
-        "src": "./assets/gallery/gallery-03-v2.webp",
+        "src": "./assets/gallery/gallery-hd-01-v7.webp",
         "alt": "Veerendra and Sarita sitting together by the water"
       },
       {
-        "src": "./assets/gallery/gallery-06-v2.webp",
-        "alt": "Sarita and Veerendra hand in hand on the temple steps"
+        "src": "./assets/gallery/gallery-hd-02-v7.webp",
+        "alt": "Veerendra and Sarita sitting together on the temple steps"
       },
       {
-        "src": "./assets/gallery/gallery-01-v2.webp",
+        "src": "./assets/gallery/gallery-hd-03-v7.webp",
+        "alt": "Sarita and Veerendra sharing a quiet moment by the lake"
+      },
+      {
+        "src": "./assets/gallery/gallery-hd-04-v7.webp",
+        "alt": "Sarita and Veerendra on the garden path"
+      },
+      {
+        "src": "./assets/gallery/gallery-hd-05-v7.webp",
         "alt": "Sarita and Veerendra by the lake at sunset"
-      },
-      {
-        "src": "./assets/gallery/gallery-07-v2.webp",
-        "alt": "Sarita and Veerendra in front of a terracotta wall"
-      },
-      {
-        "src": "./assets/gallery/gallery-04-v2.webp",
-        "alt": "A quiet moment between Sarita and Veerendra"
       }
     ]
   },
