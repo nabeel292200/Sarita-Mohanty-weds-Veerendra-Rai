@@ -6,11 +6,13 @@ export const weddingConfig = {
     "passwordProtected": false
   },
   "couple": {
-    "brideName": "Sarita Mohanty",
-    "brideParents": "Daughter of Mr. & Mrs. Bidyadhar Mohanty\nGranddaughter of Late Shatrughan Mohanty",
-    "groomName": "Veerendra Rai",
-    "groomParents": "Son of Mr. & Mrs. Pankaj Rai\nGrandson of Late Lalmani Rai",
-    "monogram": "S · V"
+    // The template shows the "bride*" fields first. The client wants the groom on top,
+    // so "bride*" holds the groom's details and "groom*" holds the bride's.
+    "brideName": "Veerendra Rai",
+    "brideParents": "Son of Mr. & Mrs. Parvesh Rai\nGrandson of Late Lalmani Rai",
+    "groomName": "Sarita Mohanty",
+    "groomParents": "Daughter of Mr. & Mrs. Bidyadhar Mohanty\nGranddaughter of Late Shatrughan Mohanty",
+    "monogram": "V · S"
   },
   "copy": {
     "heroKicker": "Together with their families",
@@ -57,6 +59,10 @@ export const weddingConfig = {
     "backgroundMusic": "./assets/audio/music.mp3",
     "gallery": [
       {
+        "src": "./assets/gallery/gallery-03-v2.webp",
+        "alt": "Veerendra and Sarita sitting together by the water"
+      },
+      {
         "src": "./assets/gallery/gallery-06-v2.webp",
         "alt": "Sarita and Veerendra hand in hand on the temple steps"
       },
@@ -67,10 +73,6 @@ export const weddingConfig = {
       {
         "src": "./assets/gallery/gallery-07-v2.webp",
         "alt": "Sarita and Veerendra in front of a terracotta wall"
-      },
-      {
-        "src": "./assets/gallery/gallery-03-v2.webp",
-        "alt": "Sarita and Veerendra sitting together by the water"
       },
       {
         "src": "./assets/gallery/gallery-04-v2.webp",
