@@ -7,9 +7,9 @@ export const weddingConfig = {
   },
   "couple": {
     "brideName": "Sarita Mohanty",
-    "brideParents": "Daughter of Sasmita Mohanty & Bidyadhar Mohanty",
+    "brideParents": "Daughter of Mr. & Mrs. Bidyadhar Mohanty\nGranddaughter of Late Shatrughan Mohanty",
     "groomName": "Veerendra Rai",
-    "groomParents": "Son of Parvesh Rai & Pankaj Rai",
+    "groomParents": "Son of Mr. & Mrs. Pankaj Rai\nGrandson of Late Lalmani Rai",
     "monogram": "S · V"
   },
   "copy": {
@@ -126,18 +126,18 @@ export const weddingConfig = {
     },
     {
       "time": "8:00 PM",
-      "title": "Wedding ceremony",
+      "title": "Wedding ceremony & reception",
       "detail": "Exchange of vows & rings"
+    },
+    {
+      "time": "8:30 PM",
+      "title": "Dinner",
+      "detail": "A feast shared with love"
     },
     {
       "time": "9:00 PM",
       "title": "Toasts & photographs",
       "detail": "Family greetings & portraits"
-    },
-    {
-      "time": "9:30 PM",
-      "title": "Dinner",
-      "detail": "A feast shared with love"
     }
   ],
   "rsvp": {
